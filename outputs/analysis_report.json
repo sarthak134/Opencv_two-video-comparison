@@ -1,0 +1,1502 @@
+[
+    {
+        "frame": 0,
+        "ssim_score": 1.0,
+        "motion_difference": 0.00022217817604541779,
+        "difference_boxes": []
+    },
+    {
+        "frame": 1,
+        "ssim_score": 1.0,
+        "motion_difference": 0.00022236346558202058,
+        "difference_boxes": []
+    },
+    {
+        "frame": 2,
+        "ssim_score": 1.0,
+        "motion_difference": 0.000297760620014742,
+        "difference_boxes": []
+    },
+    {
+        "frame": 3,
+        "ssim_score": 1.0,
+        "motion_difference": 0.0002259713364765048,
+        "difference_boxes": []
+    },
+    {
+        "frame": 4,
+        "ssim_score": 1.0,
+        "motion_difference": 0.0002317876642337069,
+        "difference_boxes": []
+    },
+    {
+        "frame": 5,
+        "ssim_score": 1.0,
+        "motion_difference": 0.00019394517585169524,
+        "difference_boxes": []
+    },
+    {
+        "frame": 6,
+        "ssim_score": 1.0,
+        "motion_difference": 0.00018484200700186193,
+        "difference_boxes": []
+    },
+    {
+        "frame": 7,
+        "ssim_score": 1.0,
+        "motion_difference": 0.00022679167159367353,
+        "difference_boxes": []
+    },
+    {
+        "frame": 8,
+        "ssim_score": 1.0,
+        "motion_difference": 0.00021049079077783972,
+        "difference_boxes": []
+    },
+    {
+        "frame": 9,
+        "ssim_score": 1.0,
+        "motion_difference": 0.0002247966331196949,
+        "difference_boxes": []
+    },
+    {
+        "frame": 10,
+        "ssim_score": 1.0,
+        "motion_difference": 0.00016139853687491268,
+        "difference_boxes": []
+    },
+    {
+        "frame": 11,
+        "ssim_score": 1.0,
+        "motion_difference": 0.00015820756379980594,
+        "difference_boxes": []
+    },
+    {
+        "frame": 12,
+        "ssim_score": 1.0,
+        "motion_difference": 0.00019842085021082312,
+        "difference_boxes": []
+    },
+    {
+        "frame": 13,
+        "ssim_score": 1.0,
+        "motion_difference": 0.00020028266590088606,
+        "difference_boxes": []
+    },
+    {
+        "frame": 14,
+        "ssim_score": 1.0,
+        "motion_difference": 0.00021127417858224362,
+        "difference_boxes": []
+    },
+    {
+        "frame": 15,
+        "ssim_score": 1.0,
+        "motion_difference": 0.0002242634946014732,
+        "difference_boxes": []
+    },
+    {
+        "frame": 16,
+        "ssim_score": 1.0,
+        "motion_difference": 0.00019504301599226892,
+        "difference_boxes": []
+    },
+    {
+        "frame": 17,
+        "ssim_score": 1.0,
+        "motion_difference": 0.00021190002735238522,
+        "difference_boxes": []
+    },
+    {
+        "frame": 18,
+        "ssim_score": 1.0,
+        "motion_difference": 0.0002748222614172846,
+        "difference_boxes": []
+    },
+    {
+        "frame": 19,
+        "ssim_score": 1.0,
+        "motion_difference": 0.0002527526521589607,
+        "difference_boxes": []
+    },
+    {
+        "frame": 20,
+        "ssim_score": 1.0,
+        "motion_difference": 0.0002092275972245261,
+        "difference_boxes": []
+    },
+    {
+        "frame": 21,
+        "ssim_score": 1.0,
+        "motion_difference": 0.0002161345910280943,
+        "difference_boxes": []
+    },
+    {
+        "frame": 22,
+        "ssim_score": 1.0,
+        "motion_difference": 0.0001718762214295566,
+        "difference_boxes": []
+    },
+    {
+        "frame": 23,
+        "ssim_score": 1.0,
+        "motion_difference": 0.00015783864364493638,
+        "difference_boxes": []
+    },
+    {
+        "frame": 24,
+        "ssim_score": 1.0,
+        "motion_difference": 0.00015760769019834697,
+        "difference_boxes": []
+    },
+    {
+        "frame": 25,
+        "ssim_score": 1.0,
+        "motion_difference": 0.00014901418762747198,
+        "difference_boxes": []
+    },
+    {
+        "frame": 26,
+        "ssim_score": 1.0,
+        "motion_difference": 0.00014788280532229692,
+        "difference_boxes": []
+    },
+    {
+        "frame": 27,
+        "ssim_score": 1.0,
+        "motion_difference": 0.00013012488489039242,
+        "difference_boxes": []
+    },
+    {
+        "frame": 28,
+        "ssim_score": 1.0,
+        "motion_difference": 0.0001548370928503573,
+        "difference_boxes": []
+    },
+    {
+        "frame": 29,
+        "ssim_score": 1.0,
+        "motion_difference": 0.00014791170542594045,
+        "difference_boxes": []
+    },
+    {
+        "frame": 30,
+        "ssim_score": 1.0,
+        "motion_difference": 0.00021626353554893285,
+        "difference_boxes": []
+    },
+    {
+        "frame": 31,
+        "ssim_score": 1.0,
+        "motion_difference": 0.0002082675346173346,
+        "difference_boxes": []
+    },
+    {
+        "frame": 32,
+        "ssim_score": 1.0,
+        "motion_difference": 0.0002155772817786783,
+        "difference_boxes": []
+    },
+    {
+        "frame": 33,
+        "ssim_score": 1.0,
+        "motion_difference": 0.00027780968230217695,
+        "difference_boxes": []
+    },
+    {
+        "frame": 34,
+        "ssim_score": 1.0,
+        "motion_difference": 0.00027583667542785406,
+        "difference_boxes": []
+    },
+    {
+        "frame": 35,
+        "ssim_score": 1.0,
+        "motion_difference": 0.00018205064407084137,
+        "difference_boxes": []
+    },
+    {
+        "frame": 36,
+        "ssim_score": 1.0,
+        "motion_difference": 0.00018212474242318422,
+        "difference_boxes": []
+    },
+    {
+        "frame": 37,
+        "ssim_score": 1.0,
+        "motion_difference": 0.0001113190155592747,
+        "difference_boxes": []
+    },
+    {
+        "frame": 38,
+        "ssim_score": 1.0,
+        "motion_difference": 0.00017144509183708578,
+        "difference_boxes": []
+    },
+    {
+        "frame": 39,
+        "ssim_score": 1.0,
+        "motion_difference": 0.00017092724738176912,
+        "difference_boxes": []
+    },
+    {
+        "frame": 40,
+        "ssim_score": 1.0,
+        "motion_difference": 0.00012563573545776308,
+        "difference_boxes": []
+    },
+    {
+        "frame": 41,
+        "ssim_score": 1.0,
+        "motion_difference": 0.00011528909089975059,
+        "difference_boxes": []
+    },
+    {
+        "frame": 42,
+        "ssim_score": 1.0,
+        "motion_difference": 0.00020662853785324842,
+        "difference_boxes": []
+    },
+    {
+        "frame": 43,
+        "ssim_score": 1.0,
+        "motion_difference": 0.0001955658954102546,
+        "difference_boxes": []
+    },
+    {
+        "frame": 44,
+        "ssim_score": 1.0,
+        "motion_difference": 0.00020400989160407335,
+        "difference_boxes": []
+    },
+    {
+        "frame": 45,
+        "ssim_score": 1.0,
+        "motion_difference": 0.00020309440151322633,
+        "difference_boxes": []
+    },
+    {
+        "frame": 46,
+        "ssim_score": 1.0,
+        "motion_difference": 0.00020317966118454933,
+        "difference_boxes": []
+    },
+    {
+        "frame": 47,
+        "ssim_score": 1.0,
+        "motion_difference": 0.00017191009828820825,
+        "difference_boxes": []
+    },
+    {
+        "frame": 48,
+        "ssim_score": 1.0,
+        "motion_difference": 0.00028193730395287275,
+        "difference_boxes": []
+    },
+    {
+        "frame": 49,
+        "ssim_score": 1.0,
+        "motion_difference": 0.0002812149468809366,
+        "difference_boxes": []
+    },
+    {
+        "frame": 50,
+        "ssim_score": 1.0,
+        "motion_difference": 0.00018435693345963955,
+        "difference_boxes": []
+    },
+    {
+        "frame": 51,
+        "ssim_score": 1.0,
+        "motion_difference": 0.00018442556029185653,
+        "difference_boxes": []
+    },
+    {
+        "frame": 52,
+        "ssim_score": 1.0,
+        "motion_difference": 0.00024361374380532652,
+        "difference_boxes": []
+    },
+    {
+        "frame": 53,
+        "ssim_score": 1.0,
+        "motion_difference": 0.0001828215317800641,
+        "difference_boxes": []
+    },
+    {
+        "frame": 54,
+        "ssim_score": 1.0,
+        "motion_difference": 0.00018244562670588493,
+        "difference_boxes": []
+    },
+    {
+        "frame": 55,
+        "ssim_score": 1.0,
+        "motion_difference": 0.00023915494966786355,
+        "difference_boxes": []
+    },
+    {
+        "frame": 56,
+        "ssim_score": 1.0,
+        "motion_difference": 0.00023902910470496863,
+        "difference_boxes": []
+    },
+    {
+        "frame": 57,
+        "ssim_score": 1.0,
+        "motion_difference": 0.00027093131211586297,
+        "difference_boxes": []
+    },
+    {
+        "frame": 58,
+        "ssim_score": 1.0,
+        "motion_difference": 0.00013990483421366662,
+        "difference_boxes": []
+    },
+    {
+        "frame": 59,
+        "ssim_score": 1.0,
+        "motion_difference": 0.00014570313214790076,
+        "difference_boxes": []
+    },
+    {
+        "frame": 60,
+        "ssim_score": 1.0,
+        "motion_difference": 0.00025014448328875005,
+        "difference_boxes": []
+    },
+    {
+        "frame": 61,
+        "ssim_score": 1.0,
+        "motion_difference": 0.0002405999111942947,
+        "difference_boxes": []
+    },
+    {
+        "frame": 62,
+        "ssim_score": 1.0,
+        "motion_difference": 0.00010602161637507379,
+        "difference_boxes": []
+    },
+    {
+        "frame": 63,
+        "ssim_score": 1.0,
+        "motion_difference": 0.000157022281200625,
+        "difference_boxes": []
+    },
+    {
+        "frame": 64,
+        "ssim_score": 1.0,
+        "motion_difference": 0.00016013735148590058,
+        "difference_boxes": []
+    },
+    {
+        "frame": 65,
+        "ssim_score": 1.0,
+        "motion_difference": 0.00012241097283549607,
+        "difference_boxes": []
+    },
+    {
+        "frame": 66,
+        "ssim_score": 1.0,
+        "motion_difference": 0.00012241944205015898,
+        "difference_boxes": []
+    },
+    {
+        "frame": 67,
+        "ssim_score": 1.0,
+        "motion_difference": 0.00016456347657367587,
+        "difference_boxes": []
+    },
+    {
+        "frame": 68,
+        "ssim_score": 1.0,
+        "motion_difference": 0.00017787015531212091,
+        "difference_boxes": []
+    },
+    {
+        "frame": 69,
+        "ssim_score": 1.0,
+        "motion_difference": 0.00017451841267757118,
+        "difference_boxes": []
+    },
+    {
+        "frame": 70,
+        "ssim_score": 1.0,
+        "motion_difference": 0.00020618573762476444,
+        "difference_boxes": []
+    },
+    {
+        "frame": 71,
+        "ssim_score": 1.0,
+        "motion_difference": 0.00020329243852756917,
+        "difference_boxes": []
+    },
+    {
+        "frame": 72,
+        "ssim_score": 1.0,
+        "motion_difference": 0.0001893608714453876,
+        "difference_boxes": []
+    },
+    {
+        "frame": 73,
+        "ssim_score": 1.0,
+        "motion_difference": 0.00022558053024113178,
+        "difference_boxes": []
+    },
+    {
+        "frame": 74,
+        "ssim_score": 1.0,
+        "motion_difference": 0.00022810278460383415,
+        "difference_boxes": []
+    },
+    {
+        "frame": 75,
+        "ssim_score": 1.0,
+        "motion_difference": 0.00021022235159762204,
+        "difference_boxes": []
+    },
+    {
+        "frame": 76,
+        "ssim_score": 1.0,
+        "motion_difference": 0.00020892327302135527,
+        "difference_boxes": []
+    },
+    {
+        "frame": 77,
+        "ssim_score": 1.0,
+        "motion_difference": 0.00017967096937354654,
+        "difference_boxes": []
+    },
+    {
+        "frame": 78,
+        "ssim_score": 1.0,
+        "motion_difference": 0.00023463607067242265,
+        "difference_boxes": []
+    },
+    {
+        "frame": 79,
+        "ssim_score": 1.0,
+        "motion_difference": 0.00020113063510507345,
+        "difference_boxes": []
+    },
+    {
+        "frame": 80,
+        "ssim_score": 1.0,
+        "motion_difference": 0.00014477132936008275,
+        "difference_boxes": []
+    },
+    {
+        "frame": 81,
+        "ssim_score": 1.0,
+        "motion_difference": 0.00014091076445765793,
+        "difference_boxes": []
+    },
+    {
+        "frame": 82,
+        "ssim_score": 1.0,
+        "motion_difference": 0.00019291987700853497,
+        "difference_boxes": []
+    },
+    {
+        "frame": 83,
+        "ssim_score": 1.0,
+        "motion_difference": 0.00016731418145354837,
+        "difference_boxes": []
+    },
+    {
+        "frame": 84,
+        "ssim_score": 1.0,
+        "motion_difference": 0.00018484279280528426,
+        "difference_boxes": []
+    },
+    {
+        "frame": 85,
+        "ssim_score": 1.0,
+        "motion_difference": 0.00015058903954923153,
+        "difference_boxes": []
+    },
+    {
+        "frame": 86,
+        "ssim_score": 1.0,
+        "motion_difference": 0.0001560538075864315,
+        "difference_boxes": []
+    },
+    {
+        "frame": 87,
+        "ssim_score": 1.0,
+        "motion_difference": 0.00022321571304928511,
+        "difference_boxes": []
+    },
+    {
+        "frame": 88,
+        "ssim_score": 1.0,
+        "motion_difference": 0.0002449924359098077,
+        "difference_boxes": []
+    },
+    {
+        "frame": 89,
+        "ssim_score": 1.0,
+        "motion_difference": 0.0002845980052370578,
+        "difference_boxes": []
+    },
+    {
+        "frame": 90,
+        "ssim_score": 1.0,
+        "motion_difference": 0.00017165139433927834,
+        "difference_boxes": []
+    },
+    {
+        "frame": 91,
+        "ssim_score": 1.0,
+        "motion_difference": 0.00017031557217705995,
+        "difference_boxes": []
+    },
+    {
+        "frame": 92,
+        "ssim_score": 1.0,
+        "motion_difference": 0.0001719441352179274,
+        "difference_boxes": []
+    },
+    {
+        "frame": 93,
+        "ssim_score": 1.0,
+        "motion_difference": 0.0002045446599368006,
+        "difference_boxes": []
+    },
+    {
+        "frame": 94,
+        "ssim_score": 1.0,
+        "motion_difference": 0.0002026968140853569,
+        "difference_boxes": []
+    },
+    {
+        "frame": 95,
+        "ssim_score": 1.0,
+        "motion_difference": 0.00012775366485584527,
+        "difference_boxes": []
+    },
+    {
+        "frame": 96,
+        "ssim_score": 1.0,
+        "motion_difference": 0.00013876611774321645,
+        "difference_boxes": []
+    },
+    {
+        "frame": 97,
+        "ssim_score": 1.0,
+        "motion_difference": 0.00041076503111980855,
+        "difference_boxes": []
+    },
+    {
+        "frame": 98,
+        "ssim_score": 1.0,
+        "motion_difference": 0.00030552505631931126,
+        "difference_boxes": []
+    },
+    {
+        "frame": 99,
+        "ssim_score": 1.0,
+        "motion_difference": 0.00030614531715400517,
+        "difference_boxes": []
+    },
+    {
+        "frame": 100,
+        "ssim_score": 1.0,
+        "motion_difference": 0.00019465242803562433,
+        "difference_boxes": []
+    },
+    {
+        "frame": 101,
+        "ssim_score": 1.0,
+        "motion_difference": 0.00017226256022695452,
+        "difference_boxes": []
+    },
+    {
+        "frame": 102,
+        "ssim_score": 1.0,
+        "motion_difference": 0.00011674508277792484,
+        "difference_boxes": []
+    },
+    {
+        "frame": 103,
+        "ssim_score": 1.0,
+        "motion_difference": 0.00018900071154348552,
+        "difference_boxes": []
+    },
+    {
+        "frame": 104,
+        "ssim_score": 1.0,
+        "motion_difference": 0.00017519017274025828,
+        "difference_boxes": []
+    },
+    {
+        "frame": 105,
+        "ssim_score": 1.0,
+        "motion_difference": 0.00012375687947496772,
+        "difference_boxes": []
+    },
+    {
+        "frame": 106,
+        "ssim_score": 1.0,
+        "motion_difference": 0.00013496115570887923,
+        "difference_boxes": []
+    },
+    {
+        "frame": 107,
+        "ssim_score": 1.0,
+        "motion_difference": 0.0002005023561650887,
+        "difference_boxes": []
+    },
+    {
+        "frame": 108,
+        "ssim_score": 1.0,
+        "motion_difference": 0.00022207885922398418,
+        "difference_boxes": []
+    },
+    {
+        "frame": 109,
+        "ssim_score": 1.0,
+        "motion_difference": 0.00022074070875532925,
+        "difference_boxes": []
+    },
+    {
+        "frame": 110,
+        "ssim_score": 1.0,
+        "motion_difference": 0.00016000533651094884,
+        "difference_boxes": []
+    },
+    {
+        "frame": 111,
+        "ssim_score": 1.0,
+        "motion_difference": 0.00015793456987012178,
+        "difference_boxes": []
+    },
+    {
+        "frame": 112,
+        "ssim_score": 1.0,
+        "motion_difference": 0.00023311498807743192,
+        "difference_boxes": []
+    },
+    {
+        "frame": 113,
+        "ssim_score": 1.0,
+        "motion_difference": 0.00018525034829508513,
+        "difference_boxes": []
+    },
+    {
+        "frame": 114,
+        "ssim_score": 1.0,
+        "motion_difference": 0.00018886879843194038,
+        "difference_boxes": []
+    },
+    {
+        "frame": 115,
+        "ssim_score": 1.0,
+        "motion_difference": 0.00024981499882414937,
+        "difference_boxes": []
+    },
+    {
+        "frame": 116,
+        "ssim_score": 1.0,
+        "motion_difference": 0.0002497238165233284,
+        "difference_boxes": []
+    },
+    {
+        "frame": 117,
+        "ssim_score": 1.0,
+        "motion_difference": 0.0002396928466623649,
+        "difference_boxes": []
+    },
+    {
+        "frame": 118,
+        "ssim_score": 1.0,
+        "motion_difference": 0.0002683794009499252,
+        "difference_boxes": []
+    },
+    {
+        "frame": 119,
+        "ssim_score": 1.0,
+        "motion_difference": 0.00025659005041234195,
+        "difference_boxes": []
+    },
+    {
+        "frame": 120,
+        "ssim_score": 1.0,
+        "motion_difference": 0.00032506248680874705,
+        "difference_boxes": []
+    },
+    {
+        "frame": 121,
+        "ssim_score": 1.0,
+        "motion_difference": 0.0003296836221124977,
+        "difference_boxes": []
+    },
+    {
+        "frame": 122,
+        "ssim_score": 1.0,
+        "motion_difference": 0.0001871278218459338,
+        "difference_boxes": []
+    },
+    {
+        "frame": 123,
+        "ssim_score": 1.0,
+        "motion_difference": 0.00020715106802526861,
+        "difference_boxes": []
+    },
+    {
+        "frame": 124,
+        "ssim_score": 1.0,
+        "motion_difference": 0.00020711588149424642,
+        "difference_boxes": []
+    },
+    {
+        "frame": 125,
+        "ssim_score": 1.0,
+        "motion_difference": 0.0003599693882279098,
+        "difference_boxes": []
+    },
+    {
+        "frame": 126,
+        "ssim_score": 1.0,
+        "motion_difference": 0.0003369648184161633,
+        "difference_boxes": []
+    },
+    {
+        "frame": 127,
+        "ssim_score": 1.0,
+        "motion_difference": 0.00029320994508452713,
+        "difference_boxes": []
+    },
+    {
+        "frame": 128,
+        "ssim_score": 1.0,
+        "motion_difference": 0.0003230489674024284,
+        "difference_boxes": []
+    },
+    {
+        "frame": 129,
+        "ssim_score": 1.0,
+        "motion_difference": 0.00031646116985939443,
+        "difference_boxes": []
+    },
+    {
+        "frame": 130,
+        "ssim_score": 1.0,
+        "motion_difference": 0.00019006252114195377,
+        "difference_boxes": []
+    },
+    {
+        "frame": 131,
+        "ssim_score": 1.0,
+        "motion_difference": 0.00019337258709128946,
+        "difference_boxes": []
+    },
+    {
+        "frame": 132,
+        "ssim_score": 1.0,
+        "motion_difference": 0.00020322352065704763,
+        "difference_boxes": []
+    },
+    {
+        "frame": 133,
+        "ssim_score": 1.0,
+        "motion_difference": 0.00012712337775155902,
+        "difference_boxes": []
+    },
+    {
+        "frame": 134,
+        "ssim_score": 1.0,
+        "motion_difference": 0.0001273874513572082,
+        "difference_boxes": []
+    },
+    {
+        "frame": 135,
+        "ssim_score": 1.0,
+        "motion_difference": 0.00016424967907369137,
+        "difference_boxes": []
+    },
+    {
+        "frame": 136,
+        "ssim_score": 1.0,
+        "motion_difference": 0.0001945752155734226,
+        "difference_boxes": []
+    },
+    {
+        "frame": 137,
+        "ssim_score": 1.0,
+        "motion_difference": 0.00021807993471156806,
+        "difference_boxes": []
+    },
+    {
+        "frame": 138,
+        "ssim_score": 1.0,
+        "motion_difference": 0.00024132356338668615,
+        "difference_boxes": []
+    },
+    {
+        "frame": 139,
+        "ssim_score": 1.0,
+        "motion_difference": 0.00024311045126523823,
+        "difference_boxes": []
+    },
+    {
+        "frame": 140,
+        "ssim_score": 1.0,
+        "motion_difference": 0.0002666557556949556,
+        "difference_boxes": []
+    },
+    {
+        "frame": 141,
+        "ssim_score": 1.0,
+        "motion_difference": 0.0003006230981554836,
+        "difference_boxes": []
+    },
+    {
+        "frame": 142,
+        "ssim_score": 1.0,
+        "motion_difference": 0.00024114536063279957,
+        "difference_boxes": []
+    },
+    {
+        "frame": 143,
+        "ssim_score": 1.0,
+        "motion_difference": 0.0002190758823417127,
+        "difference_boxes": []
+    },
+    {
+        "frame": 144,
+        "ssim_score": 1.0,
+        "motion_difference": 0.00021969091903883964,
+        "difference_boxes": []
+    },
+    {
+        "frame": 145,
+        "ssim_score": 1.0,
+        "motion_difference": 0.00018707491108216345,
+        "difference_boxes": []
+    },
+    {
+        "frame": 146,
+        "ssim_score": 1.0,
+        "motion_difference": 0.00018955653649754822,
+        "difference_boxes": []
+    },
+    {
+        "frame": 147,
+        "ssim_score": 1.0,
+        "motion_difference": 0.0002004854177357629,
+        "difference_boxes": []
+    },
+    {
+        "frame": 148,
+        "ssim_score": 1.0,
+        "motion_difference": 0.00026541162515059114,
+        "difference_boxes": []
+    },
+    {
+        "frame": 149,
+        "ssim_score": 1.0,
+        "motion_difference": 0.0002744734811130911,
+        "difference_boxes": []
+    },
+    {
+        "frame": 150,
+        "ssim_score": 1.0,
+        "motion_difference": 0.00020625056640710682,
+        "difference_boxes": []
+    },
+    {
+        "frame": 151,
+        "ssim_score": 1.0,
+        "motion_difference": 0.0002074011426884681,
+        "difference_boxes": []
+    },
+    {
+        "frame": 152,
+        "ssim_score": 1.0,
+        "motion_difference": 0.00014912629558239132,
+        "difference_boxes": []
+    },
+    {
+        "frame": 153,
+        "ssim_score": 1.0,
+        "motion_difference": 0.00023857525957282633,
+        "difference_boxes": []
+    },
+    {
+        "frame": 154,
+        "ssim_score": 1.0,
+        "motion_difference": 0.00018015540263149887,
+        "difference_boxes": []
+    },
+    {
+        "frame": 155,
+        "ssim_score": 1.0,
+        "motion_difference": 0.0001765185152180493,
+        "difference_boxes": []
+    },
+    {
+        "frame": 156,
+        "ssim_score": 1.0,
+        "motion_difference": 0.00017792891594581306,
+        "difference_boxes": []
+    },
+    {
+        "frame": 157,
+        "ssim_score": 1.0,
+        "motion_difference": 0.00017325422959402204,
+        "difference_boxes": []
+    },
+    {
+        "frame": 158,
+        "ssim_score": 1.0,
+        "motion_difference": 0.0002153751702280715,
+        "difference_boxes": []
+    },
+    {
+        "frame": 159,
+        "ssim_score": 1.0,
+        "motion_difference": 0.0001732320961309597,
+        "difference_boxes": []
+    },
+    {
+        "frame": 160,
+        "ssim_score": 1.0,
+        "motion_difference": 0.00020285334903746843,
+        "difference_boxes": []
+    },
+    {
+        "frame": 161,
+        "ssim_score": 1.0,
+        "motion_difference": 0.00020301665063016117,
+        "difference_boxes": []
+    },
+    {
+        "frame": 162,
+        "ssim_score": 1.0,
+        "motion_difference": 0.0002010602765949443,
+        "difference_boxes": []
+    },
+    {
+        "frame": 163,
+        "ssim_score": 1.0,
+        "motion_difference": 0.0002182796597480774,
+        "difference_boxes": []
+    },
+    {
+        "frame": 164,
+        "ssim_score": 1.0,
+        "motion_difference": 0.00022792404342908412,
+        "difference_boxes": []
+    },
+    {
+        "frame": 165,
+        "ssim_score": 1.0,
+        "motion_difference": 0.0003239862562622875,
+        "difference_boxes": []
+    },
+    {
+        "frame": 166,
+        "ssim_score": 1.0,
+        "motion_difference": 0.0003239702491555363,
+        "difference_boxes": []
+    },
+    {
+        "frame": 167,
+        "ssim_score": 1.0,
+        "motion_difference": 0.00023543763381894678,
+        "difference_boxes": []
+    },
+    {
+        "frame": 168,
+        "ssim_score": 1.0,
+        "motion_difference": 0.0002543555456213653,
+        "difference_boxes": []
+    },
+    {
+        "frame": 169,
+        "ssim_score": 1.0,
+        "motion_difference": 0.00011328684922773391,
+        "difference_boxes": []
+    },
+    {
+        "frame": 170,
+        "ssim_score": 1.0,
+        "motion_difference": 0.0001100285371649079,
+        "difference_boxes": []
+    },
+    {
+        "frame": 171,
+        "ssim_score": 1.0,
+        "motion_difference": 0.00014238886069506407,
+        "difference_boxes": []
+    },
+    {
+        "frame": 172,
+        "ssim_score": 1.0,
+        "motion_difference": 0.0001489986025262624,
+        "difference_boxes": []
+    },
+    {
+        "frame": 173,
+        "ssim_score": 1.0,
+        "motion_difference": 0.00016190932365134358,
+        "difference_boxes": []
+    },
+    {
+        "frame": 174,
+        "ssim_score": 1.0,
+        "motion_difference": 0.00018571947293821722,
+        "difference_boxes": []
+    },
+    {
+        "frame": 175,
+        "ssim_score": 1.0,
+        "motion_difference": 0.00018424392328597605,
+        "difference_boxes": []
+    },
+    {
+        "frame": 176,
+        "ssim_score": 1.0,
+        "motion_difference": 0.00018591411935631186,
+        "difference_boxes": []
+    },
+    {
+        "frame": 177,
+        "ssim_score": 1.0,
+        "motion_difference": 0.0002527764590922743,
+        "difference_boxes": []
+    },
+    {
+        "frame": 178,
+        "ssim_score": 1.0,
+        "motion_difference": 0.0002476024383213371,
+        "difference_boxes": []
+    },
+    {
+        "frame": 179,
+        "ssim_score": 1.0,
+        "motion_difference": 0.00019368139328435063,
+        "difference_boxes": []
+    },
+    {
+        "frame": 180,
+        "ssim_score": 1.0,
+        "motion_difference": 0.0002517201646696776,
+        "difference_boxes": []
+    },
+    {
+        "frame": 181,
+        "ssim_score": 1.0,
+        "motion_difference": 0.0002516740350984037,
+        "difference_boxes": []
+    },
+    {
+        "frame": 182,
+        "ssim_score": 1.0,
+        "motion_difference": 0.00018279810319654644,
+        "difference_boxes": []
+    },
+    {
+        "frame": 183,
+        "ssim_score": 1.0,
+        "motion_difference": 0.0001556765491841361,
+        "difference_boxes": []
+    },
+    {
+        "frame": 184,
+        "ssim_score": 1.0,
+        "motion_difference": 0.00016099981439765543,
+        "difference_boxes": []
+    },
+    {
+        "frame": 185,
+        "ssim_score": 1.0,
+        "motion_difference": 0.00013742971350438893,
+        "difference_boxes": []
+    },
+    {
+        "frame": 186,
+        "ssim_score": 1.0,
+        "motion_difference": 0.00011768227705033496,
+        "difference_boxes": []
+    },
+    {
+        "frame": 187,
+        "ssim_score": 1.0,
+        "motion_difference": 0.00023629632778465748,
+        "difference_boxes": []
+    },
+    {
+        "frame": 188,
+        "ssim_score": 1.0,
+        "motion_difference": 0.00021271556033752859,
+        "difference_boxes": []
+    },
+    {
+        "frame": 189,
+        "ssim_score": 1.0,
+        "motion_difference": 0.00012174191215308383,
+        "difference_boxes": []
+    },
+    {
+        "frame": 190,
+        "ssim_score": 1.0,
+        "motion_difference": 0.00020617115660570562,
+        "difference_boxes": []
+    },
+    {
+        "frame": 191,
+        "ssim_score": 1.0,
+        "motion_difference": 0.00018906811601482332,
+        "difference_boxes": []
+    },
+    {
+        "frame": 192,
+        "ssim_score": 1.0,
+        "motion_difference": 0.0002237039734609425,
+        "difference_boxes": []
+    },
+    {
+        "frame": 193,
+        "ssim_score": 1.0,
+        "motion_difference": 0.00020274234702810645,
+        "difference_boxes": []
+    },
+    {
+        "frame": 194,
+        "ssim_score": 1.0,
+        "motion_difference": 0.00018178934988100082,
+        "difference_boxes": []
+    },
+    {
+        "frame": 195,
+        "ssim_score": 1.0,
+        "motion_difference": 0.00016452709678560495,
+        "difference_boxes": []
+    },
+    {
+        "frame": 196,
+        "ssim_score": 1.0,
+        "motion_difference": 0.0001663886068854481,
+        "difference_boxes": []
+    },
+    {
+        "frame": 197,
+        "ssim_score": 1.0,
+        "motion_difference": 0.00023877985950093716,
+        "difference_boxes": []
+    },
+    {
+        "frame": 198,
+        "ssim_score": 1.0,
+        "motion_difference": 0.00024227541871368885,
+        "difference_boxes": []
+    },
+    {
+        "frame": 199,
+        "ssim_score": 1.0,
+        "motion_difference": 0.0003304750716779381,
+        "difference_boxes": []
+    },
+    {
+        "frame": 200,
+        "ssim_score": 1.0,
+        "motion_difference": 0.00016657957166898996,
+        "difference_boxes": []
+    },
+    {
+        "frame": 201,
+        "ssim_score": 1.0,
+        "motion_difference": 0.00016658120148349553,
+        "difference_boxes": []
+    },
+    {
+        "frame": 202,
+        "ssim_score": 1.0,
+        "motion_difference": 0.0001707492338027805,
+        "difference_boxes": []
+    },
+    {
+        "frame": 203,
+        "ssim_score": 1.0,
+        "motion_difference": 0.000144971942063421,
+        "difference_boxes": []
+    },
+    {
+        "frame": 204,
+        "ssim_score": 1.0,
+        "motion_difference": 0.00019590496958699077,
+        "difference_boxes": []
+    },
+    {
+        "frame": 205,
+        "ssim_score": 1.0,
+        "motion_difference": 0.00022433321282733232,
+        "difference_boxes": []
+    },
+    {
+        "frame": 206,
+        "ssim_score": 1.0,
+        "motion_difference": 0.00022418005391955376,
+        "difference_boxes": []
+    },
+    {
+        "frame": 207,
+        "ssim_score": 1.0,
+        "motion_difference": 0.0002703139907680452,
+        "difference_boxes": []
+    },
+    {
+        "frame": 208,
+        "ssim_score": 1.0,
+        "motion_difference": 0.0002640121092554182,
+        "difference_boxes": []
+    },
+    {
+        "frame": 209,
+        "ssim_score": 1.0,
+        "motion_difference": 0.00019958977645728737,
+        "difference_boxes": []
+    },
+    {
+        "frame": 210,
+        "ssim_score": 1.0,
+        "motion_difference": 0.00026804025401361287,
+        "difference_boxes": []
+    },
+    {
+        "frame": 211,
+        "ssim_score": 1.0,
+        "motion_difference": 0.00026512291515246034,
+        "difference_boxes": []
+    },
+    {
+        "frame": 212,
+        "ssim_score": 1.0,
+        "motion_difference": 0.0002208878140663728,
+        "difference_boxes": []
+    },
+    {
+        "frame": 213,
+        "ssim_score": 1.0,
+        "motion_difference": 0.0002255643339594826,
+        "difference_boxes": []
+    },
+    {
+        "frame": 214,
+        "ssim_score": 1.0,
+        "motion_difference": 0.00015487683413084596,
+        "difference_boxes": []
+    },
+    {
+        "frame": 215,
+        "ssim_score": 1.0,
+        "motion_difference": 0.00018705648835748434,
+        "difference_boxes": []
+    },
+    {
+        "frame": 216,
+        "ssim_score": 1.0,
+        "motion_difference": 0.00018673643353395164,
+        "difference_boxes": []
+    },
+    {
+        "frame": 217,
+        "ssim_score": 1.0,
+        "motion_difference": 0.00015278015052899718,
+        "difference_boxes": []
+    },
+    {
+        "frame": 218,
+        "ssim_score": 1.0,
+        "motion_difference": 0.0001439600600861013,
+        "difference_boxes": []
+    },
+    {
+        "frame": 219,
+        "ssim_score": 1.0,
+        "motion_difference": 0.00017544225556775928,
+        "difference_boxes": []
+    },
+    {
+        "frame": 220,
+        "ssim_score": 1.0,
+        "motion_difference": 0.0001839560572989285,
+        "difference_boxes": []
+    },
+    {
+        "frame": 221,
+        "ssim_score": 1.0,
+        "motion_difference": 0.00018944122712127864,
+        "difference_boxes": []
+    },
+    {
+        "frame": 222,
+        "ssim_score": 1.0,
+        "motion_difference": 0.00019643205450847745,
+        "difference_boxes": []
+    },
+    {
+        "frame": 223,
+        "ssim_score": 1.0,
+        "motion_difference": 0.00019556537154130638,
+        "difference_boxes": []
+    },
+    {
+        "frame": 224,
+        "ssim_score": 1.0,
+        "motion_difference": 0.00013604931882582605,
+        "difference_boxes": []
+    },
+    {
+        "frame": 225,
+        "ssim_score": 1.0,
+        "motion_difference": 0.00014246617502067238,
+        "difference_boxes": []
+    },
+    {
+        "frame": 226,
+        "ssim_score": 1.0,
+        "motion_difference": 0.0001410491968272254,
+        "difference_boxes": []
+    },
+    {
+        "frame": 227,
+        "ssim_score": 1.0,
+        "motion_difference": 0.00013632008631248027,
+        "difference_boxes": []
+    },
+    {
+        "frame": 228,
+        "ssim_score": 1.0,
+        "motion_difference": 0.00013136332563590258,
+        "difference_boxes": []
+    },
+    {
+        "frame": 229,
+        "ssim_score": 1.0,
+        "motion_difference": 0.00017797964392229915,
+        "difference_boxes": []
+    },
+    {
+        "frame": 230,
+        "ssim_score": 1.0,
+        "motion_difference": 0.0001488228444941342,
+        "difference_boxes": []
+    },
+    {
+        "frame": 231,
+        "ssim_score": 1.0,
+        "motion_difference": 0.00014963606372475624,
+        "difference_boxes": []
+    },
+    {
+        "frame": 232,
+        "ssim_score": 1.0,
+        "motion_difference": 0.00012340351531747729,
+        "difference_boxes": []
+    },
+    {
+        "frame": 233,
+        "ssim_score": 1.0,
+        "motion_difference": 0.00011676127905957401,
+        "difference_boxes": []
+    },
+    {
+        "frame": 234,
+        "ssim_score": 1.0,
+        "motion_difference": 0.00010654022480593994,
+        "difference_boxes": []
+    },
+    {
+        "frame": 235,
+        "ssim_score": 1.0,
+        "motion_difference": 0.00022946241369936615,
+        "difference_boxes": []
+    },
+    {
+        "frame": 236,
+        "ssim_score": 1.0,
+        "motion_difference": 0.00023089374008122832,
+        "difference_boxes": []
+    },
+    {
+        "frame": 237,
+        "ssim_score": 1.0,
+        "motion_difference": 0.00014514371287077665,
+        "difference_boxes": []
+    },
+    {
+        "frame": 238,
+        "ssim_score": 1.0,
+        "motion_difference": 0.0001483613159507513,
+        "difference_boxes": []
+    },
+    {
+        "frame": 239,
+        "ssim_score": 1.0,
+        "motion_difference": 0.00016147094720508903,
+        "difference_boxes": []
+    },
+    {
+        "frame": 240,
+        "ssim_score": 1.0,
+        "motion_difference": 0.00017388277046848089,
+        "difference_boxes": []
+    },
+    {
+        "frame": 241,
+        "ssim_score": 1.0,
+        "motion_difference": 0.00017392369045410305,
+        "difference_boxes": []
+    },
+    {
+        "frame": 242,
+        "ssim_score": 1.0,
+        "motion_difference": 9.826569294091314e-05,
+        "difference_boxes": []
+    },
+    {
+        "frame": 243,
+        "ssim_score": 1.0,
+        "motion_difference": 0.00010045035742223263,
+        "difference_boxes": []
+    },
+    {
+        "frame": 244,
+        "ssim_score": 1.0,
+        "motion_difference": 0.00011319418990751728,
+        "difference_boxes": []
+    },
+    {
+        "frame": 245,
+        "ssim_score": 1.0,
+        "motion_difference": 8.514936780557036e-05,
+        "difference_boxes": []
+    },
+    {
+        "frame": 246,
+        "ssim_score": 1.0,
+        "motion_difference": 8.461693505523726e-05,
+        "difference_boxes": []
+    },
+    {
+        "frame": 247,
+        "ssim_score": 1.0,
+        "motion_difference": 9.799723920878023e-05,
+        "difference_boxes": []
+    },
+    {
+        "frame": 248,
+        "ssim_score": 1.0,
+        "motion_difference": 9.898891585180536e-05,
+        "difference_boxes": []
+    },
+    {
+        "frame": 249,
+        "ssim_score": 1.0,
+        "motion_difference": 8.696725126355886e-05,
+        "difference_boxes": []
+    }
+]
